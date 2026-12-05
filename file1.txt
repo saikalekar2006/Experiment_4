@@ -1,3 +1,1 @@
 This is the original file.
-local developer change
-remote developer change
